@@ -1,4 +1,4 @@
-# 🌍 Air Quality Monitoring System — Business & Product Impact
+# 🌍 Air Quality Monitoring System 
 
 ## 1. Problem Statement
 Air pollution causes over **7 million premature deaths annually** and results in **economic losses exceeding $5 trillion worldwide**.  
